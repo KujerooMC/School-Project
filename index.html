@@ -8,6 +8,203 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta
+      name="description"
+      content="شرح مبسط للتسلسل الهيكلي لتقنيات الذكاء الاصطناعي: AI ثم ML ثم DL ثم GenAI"
+    />
+    <meta name="theme-color" content="#06205c" />
+    <title>التسلسل الهيكلي للذكاء الاصطناعي</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="progress"></div>
+    <nav aria-label="التنقل الرئيسي">
+      <a href="#home">الرئيسية</a>
+      <a href="#levels">المستويات</a>
+      <a href="#history">التاريخ</a>
+      <a href="#compare">المقارنة</a>
+      <a href="#uses">الاستخدامات</a>
+      <a href="#roadmap">طريق التعلم</a>
+      <a href="#pros">مميزات وعيوب</a>
+      <a href="#terms">القاموس</a>
+      <a href="#sources">المصادر</a>
+    </nav>
+
+    <header id="home">
+      <div class="title">
+        <h1>التسلسل الهيكلي لتقنيات الذكاء الاصطناعي</h1>
+        <p>AI ثم ML ثم DL ثم GenAI</p>
+        <p class="team">تقديم: محمد عيد وسيف الدين صالح</p>
+        <div class="cta">
+          <a class="btn gold" href="#levels">يلا نبدأ</a>
+          <a class="btn" href="#history">الحكاية من الأول</a>
+        </div>
+      </div>
+      <div class="hex big"><span>AI</span></div>
+    </header>
+
+    <main>
+      <section>
+        <h2>مقدمة</h2>
+        <p class="text">
+          الذكاء الاصطناعي بقى موجود في الموبايل ومحركات البحث وحتى الألعاب. بس
+          المصطلحات بتتلخبط على ناس كتير. في الموقع ده هنرتبها من الأوسع للأضيق،
+          علشان نعرف كل واحد فيهم فين بالظبط.
+        </p>
+      </section>
+
+      <section id="levels">
+        <h2>المستويات الأربعة</h2>
+        <p class="text">
+          اضغط على أي شكل علشان تشوف شرحه. كل مستوى جزء من اللي قبله.
+        </p>
+        <div
+          id="rings"
+          class="rings"
+          role="group"
+          aria-label="رسمة الدواير المتداخلة"
+        ></div>
+        <div id="hexRow" class="hex-row"></div>
+        <article id="details" class="arrow-box" aria-live="polite"></article>
+      </section>
+
+      <section id="history">
+        <h2>الحكاية بدأت إمتى؟</h2>
+        <p class="text">
+          الموضوع مش جديد زي ما ناس كتير فاكرة، ده بقاله أكتر من سبعين سنة.
+        </p>
+        <ol id="timeline" class="timeline"></ol>
+      </section>
+
+      <section id="compare">
+        <h2>مقارنة سريعة</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>المستوى</th>
+                <th>بيتعلم إزاي؟</th>
+                <th>محتاج بيانات قد إيه؟</th>
+                <th>بيطلع إيه؟</th>
+              </tr>
+            </thead>
+            <tbody id="compareBody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="uses">
+        <h2>بنشوفه فين كل يوم؟</h2>
+        <div id="usesGrid" class="uses"></div>
+      </section>
+
+      <section id="care">
+        <h2>خلي بالك وإنت بتستخدمه</h2>
+        <ul class="tips">
+          <li>
+            راجع أي معلومة مهمة من مصدر موثوق، لأن الأداة ممكن تألف كلام شكله
+            صح.
+          </li>
+          <li>ما تكتبش بياناتك الشخصية أو كلمات السر في أي أداة.</li>
+          <li>
+            لو البيانات اللي اتعلم منها منحازة، النتايج كمان ممكن تطلع منحازة.
+          </li>
+          <li>استخدمه علشان يساعدك تفهم، مش علشان يفكر مكانك.</li>
+        </ul>
+      </section>
+
+      <section id="roadmap">
+        <h2>عايز تتعلم؟ امشي بالترتيب ده</h2>
+        <ol class="steps">
+          <li><b>أساسيات البرمجة</b>المتغيرات والشروط والتكرار والدوال.</li>
+          <li><b>شوية رياضة</b>المتوسطات والاحتمالات والرسم البياني.</li>
+          <li><b>التعامل مع البيانات</b>تجمعها وتنضفها وتعرضها.</li>
+          <li><b>تعلم الآلة</b>تعمل نموذج صغير يتوقع أو يصنف.</li>
+          <li><b>التعلم العميق</b>تفهم الشبكات العصبية وتجربها.</li>
+        </ol>
+      </section>
+
+      <section id="pros">
+        <h2>ليه وعليه</h2>
+        <div class="buttons">
+          <button class="tab active" data-list="good">المميزات</button>
+          <button class="tab" data-list="bad">العيوب</button>
+        </div>
+        <ul id="good" class="tips">
+          <li>بيوفر وقت في الشغل المتكرر.</li>
+          <li>بيحلل بيانات كتير بسرعة.</li>
+          <li>متاح طول اليوم.</li>
+          <li>بيساعد كل طالب يفهم على قد سرعته.</li>
+        </ul>
+        <ul id="bad" class="tips" hidden>
+          <li>ممكن يطلع معلومات غلط وهو واثق.</li>
+          <li>ممكن ينقل الانحياز اللي في البيانات.</li>
+          <li>النماذج الكبيرة بتستهلك كهربا كتير.</li>
+          <li>الاعتماد الزيادة عليه بيضعف التفكير.</li>
+        </ul>
+      </section>
+
+      <section id="terms">
+        <h2>قاموس صغير</h2>
+        <input
+          id="search"
+          type="search"
+          placeholder="دوّر على مصطلح"
+          aria-label="دوّر على مصطلح"
+        />
+        <div id="termList"></div>
+        <p id="noResults" class="text" hidden>مفيش مصطلح بالاسم ده.</p>
+      </section>
+
+      <section>
+        <h2>الخلاصة</h2>
+        <p class="text">
+          الـ AI هو المظلة الكبيرة، وجواه تعلم الآلة، وجواه التعلم العميق، ومعظم
+          أدوات الذكاء التوليدي مبنية على التعلم العميق. ومهما كانت الأداة قوية،
+          لازم نراجع كلامها لأنها ممكن تغلط.
+        </p>
+      </section>
+
+      <section id="sources">
+        <h2>المصادر</h2>
+        <p class="text">المراجع الأصلية للتواريخ والمعلومات اللي في الموقع.</p>
+        <ul id="sourceList" class="tips sources"></ul>
+      </section>
+    </main>
+
+    <footer>
+      <h2>فريق العمل</h2>
+      <div class="members">
+        <div class="member">
+          <div class="hex">م</div>
+          <h3>محمد عيد</h3>
+        </div>
+        <div class="member">
+          <div class="hex">س</div>
+          <h3>سيف الدين صالح</h3>
+        </div>
+      </div>
+      <p>مشروع التسلسل الهيكلي لتقنيات الذكاء الاصطناعي، الدرس 1-2</p>
+      <a href="#home" class="up">ارجع لأول الصفحة</a>
+    </footer>
+    <a href="#home" id="toTop" aria-label="لأول الصفحة">↑</a>
+    <script src="script.js"></script>
+  </body>
+</html>
 
   <div id="progress"></div>
   <nav>
